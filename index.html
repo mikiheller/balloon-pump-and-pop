@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Balloon Pump & Pop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Sky background with clouds -->
+        <div class="sky">
+            <div class="cloud cloud-1"></div>
+            <div class="cloud cloud-2"></div>
+            <div class="cloud cloud-3"></div>
+        </div>
+        
+        <!-- Balloon area -->
+        <div class="balloon-area">
+            <div class="balloon-container">
+                <div class="balloon" id="balloon">
+                    <div class="balloon-highlight"></div>
+                    <div class="balloon-knot"></div>
+                    <div class="balloon-string"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Confetti container -->
+        <div class="confetti-container" id="confetti-container"></div>
+        
+        <!-- Pump area -->
+        <div class="pump-area">
+            <div class="pump" id="pump">
+                <div class="pump-body">
+                    <div class="pump-cylinder"></div>
+                    <div class="pump-base"></div>
+                </div>
+                <div class="pump-handle" id="pump-handle">
+                    <div class="pump-handle-grip"></div>
+                    <div class="pump-handle-rod"></div>
+                </div>
+                <div class="pump-tube"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
